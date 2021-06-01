@@ -1,6 +1,6 @@
 Contract address
 
-```cfxtest:ace2v72s12u56d14wv2ma99c2ucv4cne4exmzsrzwz```
+```cfxtest:acdwvb4xxyu5g99ybp2k872yeav387vz5pvkf0ywx0```
 
 Interval claim
 ```js

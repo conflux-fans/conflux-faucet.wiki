@@ -5,6 +5,9 @@ Contract address
 Claim methods
 
 ```js
+claimToken()
+claimCfx()
+
 // claim token
 function claimTokenRegardingSenderBalance(address tokenContractAddress);
 // claim CFX

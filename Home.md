@@ -1,1 +1,8 @@
-Welcome to the conflux-faucet wiki!
+Contract 
+
+Claim methods
+
+```js
+function claimTokenRegardingSenderBalance(address tokenContractAddress);
+function claimCfxRegardingSenderBalance();
+```
